@@ -2242,6 +2242,8 @@
  building_type_cilician_gates_desc: "$building_cilician_gates_desc$"
  building_swahili_port_pemba: "Торговые порты Пембы"
  building_swahili_port_pemba_desc: "Благодаря рифам, пляжам и мангровым лесам острова Пемба в распоряжении его обитателей есть и гавани, и ресурсы, что делает Пембу естественным торговым центром Зинджа."
+ building_type_swahili_port_pemba_desc: "$building_swahili_port_pemba_desc$"
+ building_type_swahili_port_pembas: "$building_swahili_port_pemba$"
 
  building_swahili_port_zanzibar: "Торговые порты Занзибара"
  building_swahili_port_zanzibar_desc: "Песчаные берега острова Унгуджи укрыты участками коралловых рифов, что делает его безопасной гаванью для кораблей. Торговцы со всего Индийского океана оценили природные преимущества Унгуджи как центра морской торговли."

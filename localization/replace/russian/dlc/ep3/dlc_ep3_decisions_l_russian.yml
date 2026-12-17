@@ -535,7 +535,7 @@
  adopt_state_faith_decision_desc: "Принятие [Concept('state_faith', 'государственной религии')|E], которую исповедует [ROOT.Char.GetTopLiege.GetPrimaryTitle.GetTierAsNameNoTooltip|l], — поворотный момент в истории. Дальше я и [ROOT.Char.GetTopLiege.GetPrimaryTitle.GetTierAsNamePossessiveNoTooltip|l] пойдем одним духовным путем, и я, как [ROOT.Char.GetTitleAsNameNoTooltip|l], стану сильнее, связь с подданными упрочится."
  adopt_state_faith_decision_selection_tooltip: "Принять [Concept( 'state_faith', 'государственную религию' )|E], которую исповедует [ROOT.Char.GetTopLiege.GetPrimaryTitle.GetDefinitiveName|l]"
  adopt_state_faith_confirm: "[ROOT.Char.GetTopLiege.GetPrimaryTitle.GetNameNoTooltip] — мой сюзерен, в миру и в вере."
- every_governor_of_state_faith: "Все [THIS.Char.GetTopLiege.GetPrimaryTitle.MakeScope.Var('state_faith').Faith.GetAdjective]ые [Concept( 'vassal', 'вассалы' )|E]"
+ every_governor_of_state_faith: "Все #L [THIS.Char.GetTopLiege.GetPrimaryTitle.MakeScope.Var('state_faith').Faith.GetAdjective]ые#! [Concept( 'vassal', 'вассалы' )|E]"
 
  #Found Salon
  found_salon_decision: "Устроить салон"

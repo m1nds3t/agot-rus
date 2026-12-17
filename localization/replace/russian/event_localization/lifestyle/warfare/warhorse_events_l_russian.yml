@@ -66,6 +66,7 @@
  #AGOT Modified
  #warhorse.0004.d: "Glitterhoof"
  warhorse.0004.d: "Улыбчивый."
+ warhorse.0004.courser: "Скакун."
 
  warhorse.1001.t: "[ROOT.Char.Custom('WarhorseStoryName')|U]: [ROOT.Char.Custom('HorseStoryMareStallion')|U], что заслуживает доверия"
  warhorse.1001.desc: "Моя лошадь, [ROOT.Char.Custom('WarhorseStoryName')], стала довольно известна, и, прослышав об этом животном, ко мне обратилась прославленный берейтор, предлагая свои услуги.\n\n«Взамен я прошу совсем немного»."

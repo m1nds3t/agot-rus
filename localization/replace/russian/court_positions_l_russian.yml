@@ -112,6 +112,7 @@
  COURT_POSITIONS_years_of_service: "Лет на службе: $YEARS$"
 
  COURT_POSITION_TOOLTIP_EFFECT_ON_LIEGE: "Влияние на [Concept( 'liege', 'сюзерена' )|E]:"
+ COURT_POSITION_TOOLTIP_EFFECT_ON_YOUR_LIEGE: "Влияние на вашего [Concept( 'liege', 'сюзерена' )|E]:"
  COURT_POSITION_TOOLTIP_EFFECT_ON_LIEGE_WITH_HEADING: "#S $COURT_POSITION_TOOLTIP_EFFECT_ON_LIEGE$#!#indent_newline:2 \n[CourtPositionType.GetEmployerModifierDescription]#!"
 
 

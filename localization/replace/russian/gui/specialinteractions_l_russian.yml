@@ -146,6 +146,9 @@
  #Regular
  normal_mandala_tribute_taxes: "$tributary_contract_starts_with_common$ [GetSubjectContractType( 'mandala_government_taxes' ).GetObligationName( 'mandala_tax_normal' )]"
  normal_mandala_tribute_piety: "$tributary_contract_starts_with_common$ [GetSubjectContractType( 'mandala_government_piety' ).GetObligationName( 'mandala_piety_normal' )]"
+ high_mandala_tribute_prestige: "$tributary_contract_starts_with_common$ [GetSubjectContractType( 'mandala_government_prestige' ).GetObligationName( 'mandala_prestige_high' )]"
+ low_mandala_tribute_prestige: "$tributary_contract_starts_with_common$ [GetSubjectContractType( 'mandala_government_prestige' ).GetObligationName( 'mandala_prestige_low' )]"
+ normal_mandala_tribute_prestige: "$tributary_contract_starts_with_common$ [GetSubjectContractType( 'mandala_government_prestige' ).GetObligationName( 'mandala_prestige_normal' )]"
  low_mandala_tribute_levies: "$tributary_contract_starts_with_common$ [GetSubjectContractType( 'mandala_government_levies' ).GetObligationName( 'mandala_levies_low' )]"
  #Prestige for non-Mandala
  normal_mandala_tribute_taxes: "[Concept('tributary_contract', 'Договор о дани')|E] изначально имеет пункт «[GetSubjectContractType( 'mandala_government_taxes' ).GetObligationName( 'mandala_tax_normal' )]»"
